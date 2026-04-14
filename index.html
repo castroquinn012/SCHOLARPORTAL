@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ScholarPortal - Login</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+<div class="login-layout">
+
+    <div class="login-image-side">
+        <img src="images/student-login.jpg" alt="Student">
+        <div class="login-image-overlay">
+            <h1>ScholarPortal</h1>
+            <p>Plan your academic journey with confidence.</p>
+        </div>
+    </div>
+
+    <div class="login-form-side">
+        <div class="login-form-box">
+            <p class="top-label">Student Access</p>
+            <h2>Welcome Student!</h2>
+            <p class="form-desc">
+                Log in using your Student ID to access courses, semester registration, and your transcript.
+            </p>
+
+            <label>Student ID</label>
+            <input type="text" placeholder="Enter your Student ID">
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password">
+
+            <button class="login-btn" onclick="enterPortal()">Login</button>
+
+            <button class="register-btn">
+                Register
+                <span class="verified-badge">Verified</span>
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

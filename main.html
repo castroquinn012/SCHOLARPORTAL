@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ScholarPortal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="main-page">
+
+<div class="navbar">
+    <div class="logo">ScholarPortal</div>
+
+    <div class="nav-buttons">
+        <button onclick="showSection('courses')">Courses</button>
+        <button onclick="showSection('register')">Register</button>
+        <button onclick="showSection('profile')">Profile</button>
+        <button onclick="toggleTranscript()">Transcript</button>
+    </div>
+</div>
+
+<div class="hero-banner">
+    <img src="images/hero-campus.jpg" alt="Campus">
+    <div class="hero-overlay">
+        <h1>Plan Your Academic Journey</h1>
+        <p>Browse your course catalog, organize your semester, and manage your academic records with ease.</p>
+        <button class="primary-btn" onclick="showSection('courses')">Explore Programs</button>
+    </div>
+</div>
+
+<div id="transcriptBox" class="transcript-box">
+    <h3>Transcript Overview</h3>
+    <p>Programming Fundamentals — A</p>
+    <p>Culinary Arts Basics — A-</p>
+    <p>Introduction to Tourism — B+</p>
+    <p>Foundations of Medicine — A</p>
+</div>
+
+<div id="courses" class="section active-section">
+    <h2 class="section-title">Course Catalog</h2>
+
+    <div class="course-grid">
+
+        <div class="course-card">
+            <div class="course-tab">3 Units</div>
+            <img src="images/course1.jpg" alt="Programming">
+            <h3>Programming Fundamentals</h3>
+            <p>Learn logic building, coding principles, and problem-solving for software development.</p>
+            <button onclick="addCourse('Programming Fundamentals', 3)">Add to Semester</button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-tab">3 Units</div>
+            <img src="images/course2.jpg" alt="Culinary">
+            <h3>Culinary Arts Basics</h3>
+            <p>Develop practical kitchen skills, food preparation techniques, and culinary presentation.</p>
+            <button onclick="addCourse('Culinary Arts Basics', 3)">Add to Semester</button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-tab">2 Units</div>
+            <img src="images/course3.jpg" alt="Tourism">
+            <h3>Introduction to Tourism</h3>
+            <p>Understand travel services, hospitality standards, and the foundations of cabin crew service.</p>
+            <button onclick="addCourse('Introduction to Tourism', 2)">Add to Semester</button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-tab">4 Units</div>
+            <img src="images/course4.jpg" alt="Medicine">
+            <h3>Foundations of Medicine</h3>
+            <p>Explore human health, medical sciences, and the essential principles of patient care.</p>
+            <button onclick="addCourse('Foundations of Medicine', 4)">Add to Semester</button>
+        </div>
+
+    </div>
+</div>
+
+<div id="register" class="section">
+    <h2 class="section-title">Semester Registration</h2>
+
+    <div class="register-layout">
+
+        <div class="register-card">
+            <h3>Selected Courses</h3>
+            <div id="semesterList" class="semester-list">
+                <p>No courses added yet.</p>
+            </div>
+        </div>
+
+        <div class="fees-card">
+            <h3>Fee Summary</h3>
+            <p><strong>Total Units:</strong> <span id="totalUnits">0</span></p>
+            <p><strong>Estimated Fees:</strong> ₱<span id="totalFees">0</span></p>
+            <button class="primary-btn" onclick="payFees()">Pay Fees</button>
+            <div id="feeMessage" class="fee-message"></div>
+        </div>
+
+    </div>
+</div>
+
+<div id="profile" class="section">
+    <h2 class="section-title">Student Profile</h2>
+
+    <div class="profile-card">
+        <img src="images/profile.jpg" alt="Profile">
+        <div class="profile-info">
+            <h3>Quinn Castro</h3>
+            <p><strong>Student ID:</strong> 2026-0418</p>
+            <p><strong>Program:</strong> Bachelor of Science in Entertainment and Multimedia Computing</p>
+            <p><strong>Year Level:</strong> First Year</p>
+            <p><strong>Status:</strong> Enrolled</p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
